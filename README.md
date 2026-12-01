@@ -7,6 +7,7 @@ Nepali translations for the Japanese-English dictionary **JMdict** (all 219,091 
 |---|---|
 | `data/dictionary_ne.jsonl` | One JSON object per JMdict entry: `id` (JMdict `ent_seq`), `w` (written form), `ne` (Nepali meaning), `src` (model that produced it, or `merge`), `confidence` (judge score 0-1, `null` if not judged), `judged` |
 | `data/kanji_meanings_ne.json` | Keyed by kanji character: `ne` / `en` short core meaning, `src` |
+| `data/pitch_accents.tsv` | Tokyo standard Japanese pitch-accent downstep indices (124,137 entries) from Kanjium (`accents.txt`, CC BY-SA 4.0): `surface\treading\taccents` |
 
 ## Sources and attribution (required)
 
@@ -15,6 +16,8 @@ used in accordance with the [EDRDG licence](https://www.edrdg.org/edrdg/licence.
 `jmdict-simplified` JSON release 3.6.2 (JMdict dated 2026-11-16, <https://github.com/scriptin/jmdict-simplified>).
 Project pages: <https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project> and <https://www.edrdg.org/wiki/index.php/KANJIDIC_Project>.
 Copyright in JMdict and KANJIDIC2 remains with James William Breen and EDRDG.
+
+Pitch-accent data (`data/pitch_accents.tsv`) is from **Kanjium** (<https://github.com/mifunetoshiro/kanjium>, `data/source_files/raw/accents.txt`), licensed under **CC BY-SA 4.0**.
 
 ## License: CC BY-SA 4.0
 
